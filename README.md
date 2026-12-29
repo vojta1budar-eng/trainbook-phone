@@ -22,3 +22,4 @@ If GitHub's page layout changes, follow its official GitHub Pages quickstart: ht
 ## Data backup
 
 Use Export data inside Trainbook to save a backup. Keep the downloaded JSON private. Browser data does not automatically move to a new phone.
+Refresh Pages,

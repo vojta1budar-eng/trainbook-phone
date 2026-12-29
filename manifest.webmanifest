@@ -1,0 +1,19 @@
+{
+  "name": "Trainbook 2027",
+  "short_name": "Trainbook",
+  "description": "Personal workout plan and training log",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111512",
+  "theme_color": "#111512",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
